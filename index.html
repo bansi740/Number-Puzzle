@@ -506,6 +506,22 @@
       }
     }
 
+    .brand-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: transparent;
+}
+
+.brand-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
     @media(prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: .01ms !important;
@@ -534,7 +550,9 @@
 
     <header class="topbar">
       <div class="brand">
-        <div class="brand-icon">2048</div>
+        <div class="brand-icon">
+  <img src="Glossy Number Puzzle Logo.png" alt="Number Puzzle Logo">
+</div>
         <div>
           <div class="brand-name">Number Puzzle – 2048</div>
           <span class="brand-subtitle">Think. Merge. Win.</span>
